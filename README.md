@@ -1,9 +1,11 @@
 # InvenSimulator-WotLK-Modern
 
-WoW 3.3.5a (리치왕의 분노) 클라이언트용 **InvenSimulator** 모던 UI 개편 및 기능 개선 버전입니다.
+WoW 3.3.5a (리치왕의 분노) 클라이언트용 **InvenSimulator** UI 및 기능 수정 버전
 
 <img width="808" height="548" alt="스크린샷 2026-12-04 041916" src="https://github.com/user-attachments/assets/00348630-963b-48f8-b847-bde176ade3eb" />
 
+* **와우헤드(Wowhead) 장비 플래너 스타일 인터페이스**:
+* **실시간 종족·직업 전환 및 장비 필터링** 
 
 ---
 
