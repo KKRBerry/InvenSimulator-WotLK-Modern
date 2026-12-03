@@ -1,0 +1,54 @@
+## Interface: 30300
+## Title: Inven Simulator
+## Title-koKR: |cFF669900I|cFFFFFFFFnven |cFF669900S|cFFFFFFFFimulator |cFF669900U|cFFFFFFFFI|r
+## Notes: 장비 착용 비교 애드온 UI
+## Author: Inven - InTheBlue
+## X-Website: http://wow.inven.co.kr
+## Dependencies: InvenSimulator
+## LoadOnDemand: 1
+## SavedVariables: InvenSimulatorSaveDB
+## SavedVariablesPerCharacter: InvenSimulatorCharDB
+
+libs\LibItemSpec-2.0\LibItemSpec-2.0.lua
+libs\LibItemCheck-1.0\LibItemCheck-1.0.lua
+libs\LibDropMenu-2.0\LibDropMenu-2.0.lua
+
+Core.lua
+Profile.lua
+DataBase.lua
+Calculator.lua
+PlayerStats.lua
+GemAndEnchant.lua
+ItemMenu.lua
+ItemEnchanting.lua
+ItemList.lua
+ItemDB.lua
+TalentData.lua
+Talent.lua
+SideTab.lua
+Buff.lua
+ItemBuff.lua
+ExtraBuff.lua
+Doping.lua
+Race.lua
+SetItem.lua
+
+StatLink.lua
+SaveItem.lua
+OtherChar.lua
+
+Class\Warrior.lua
+Class\Rogue.lua
+Class\Priest.lua
+Class\Mage.lua
+Class\Warlock.lua
+Class\Hunter.lua
+Class\Druid.lua
+Class\Shaman.lua
+Class\Paladin.lua
+Class\DeathKnight.lua
+
+ModernUI_Skin.lua
+ModernUI_Layout.lua
+ModernUI_Stats.lua
+Presets.lua

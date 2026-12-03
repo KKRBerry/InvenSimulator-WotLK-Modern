@@ -1,0 +1,5 @@
+<Bindings>
+  	<Binding name="INVENSIMULATOR_TOGGLE" header="INVENSIMULATOR">
+		InvenSimulator:Toggle()
+  	</Binding>
+</Bindings>

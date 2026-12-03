@@ -1,0 +1,17 @@
+## Interface: 30300
+## Title: Inven Simulator
+## Title-koKR: |cFF669900I|cFFFFFFFFnven |cFF669900S|cFFFFFFFFimulator|r
+## Notes: 장비 착용 비교 애드온
+## Author: Inven - InTheBlue
+## Version: 1.7.3
+## X-Website: http://wow.inven.co.kr
+## SavedVariables: InvenSimulatorDB
+
+libs\LibStub\LibStub.lua
+libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+libs\LibRaidComm-1.0\LibRaidComm-1.0.lua
+libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+libs\LibMapButton-1.1\LibMapButton-1.1.lua
+
+Core.lua
+Option.lua
